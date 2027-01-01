@@ -1,0 +1,14 @@
+# Secretos: nunca subir la clave de Pixabay
+.env
+.env.*
+
+# Material generado de videos
+/output/
+/tmp/
+*.mp4
+*.mp3
+*.wav
+*.srt
+*.ass
+__pycache__/
+*.pyc
